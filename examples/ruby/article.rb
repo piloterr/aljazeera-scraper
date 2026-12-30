@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/aljazeera/article")
-uri.query = URI.encode_www_form('query' => 'https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone')
+uri.query = URI.encode_www_form('query' => 'https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

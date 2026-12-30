@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.aljazeera.com",
+  "query": "https://www.aljazeera.com/economy/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/aljazeera/search?${params}`, {

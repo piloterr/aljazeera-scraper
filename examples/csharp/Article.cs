@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone");
+    "query=" + Uri.EscapeDataString("https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/aljazeera/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

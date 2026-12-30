@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone")
+	params.Set("query", "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/aljazeera/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))
